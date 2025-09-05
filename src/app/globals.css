@@ -67,6 +67,30 @@
 }
 }
 
+.room_hero{
+   background-image: url("../assets/image//image\ 303\ \(2\).svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-top: 10rem;
+  padding-bottom: 8rem;
+   padding-left: 2rem;
+  padding-right: 2rem;
+  /* padding-top: 15rem;
+  padding-left: 15rem;
+  padding-right: 15rem; */
+}
+
+@media (width > 970px) {
+.room_hero {
+  background-image: url('../assets//image/image\ 303\ \(2\).svg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding-top: 15rem;
+  padding-left: 8rem;
+  padding-right: 8rem;
+}
+}
+
 /* :root {
   --background: #ffffff;
   --foreground: #171717;

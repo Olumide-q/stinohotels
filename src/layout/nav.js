@@ -27,7 +27,9 @@ export default function Nav() {
                     <Link href='/about'>
                     <p className="cursor-pointer hover:text-[#E17245] transition-colors">About us</p>
                     </Link>
+                    <Link href='/rooms'>
                     <p className="cursor-pointer hover:text-[#E17245] transition-colors">Rooms</p>
+                    </Link>
                     <p className="cursor-not-allowed hover:text-[#E17245] transition-colors">Facilities</p>
                     <p className="cursor-not-allowed hover:text-[#E17245] transition-colors">Media</p>
                     <p className="cursor-not-allowed hover:text-[#E17245] transition-colors">Contact Us</p>
@@ -67,16 +69,18 @@ export default function Nav() {
                                     Home
                                 </p></Link>
                                 <Link href='/about'>
-                                <p className="text-lg text-gray-200 cursor-pointer hover:text-[#E17245] transition-colors py-2 border-b border-gray-200">
+                                <p className="text-lg text-gray-200 cursor-pointer hover:text-[#E17245] transition-colors py-3 border-b border-gray-200">
                                     About us
                                 </p></Link>
-                                <p className="text-lg text-gray-200 cursor-pointer hover:text-[#E17245] transition-colors py-2 border-b border-gray-200">
+                                <Link href='/rooms'>
+                                <p className="text-lg text-gray-200 cursor-pointer hover:text-[#E17245] transition-colors py-3 border-b border-gray-200">
                                     Rooms
                                 </p>
-                                <p className="text-lg text-gray-200 cursor-not-allowed hover:text-[#E17245] transition-colors py-2 border-b border-gray-200">
+                                </Link>
+                                <p className="text-lg text-gray-200 cursor-not-allowed hover:text-[#E17245] transition-colors py-3 border-b border-gray-200">
                                     Facilities
                                 </p>
-                                <p className="text-lg text-gray-200 cursor-not-allowed hover:text-[#E17245] transition-colors py-2 border-b border-gray-200">
+                                <p className="text-lg text-gray-200 cursor-not-allowed hover:text-[#E17245] transition-colors pb-2 border-b border-gray-200">
                                     Media
                                 </p>
                                  <p className="text-lg cursor-not-allowed text-gray-200  hover:text-[#E17245] transition-colors py-2 border-b border-gray-200">Contact Us</p>

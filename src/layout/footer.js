@@ -13,7 +13,7 @@ export default function Footer() {
     return(
         <div className="w-full bg-[#4A2E24] py-20 text-white">
             <div className="container mx-auto flex flex-col gap-[100px]  px-10">
-                <div className="flex flex-col lg:flex-row lg:gap-[199px] xl:gap-[299px] px-10">
+                <div className="flex flex-col lg:flex-row gap-10 lg:gap-[199px] xl:gap-[299px] px-10">
                     <div>
                      <Link href='/' className="flex gap-2  items-center text-[23px] font-bold">
                     <Image className=" "  alt="vector" src={logo} />
@@ -34,7 +34,7 @@ export default function Footer() {
                     </div>
                  <div className='flex flex-col gap-2'>
                     <div>
-                        <h1 className='text-[23px] font-bold text-[#E17245] mb-4'>Contact Information</h1>
+                        <h1 className='text-[22px] lg:text-[23px] font-bold text-[#E17245] mb-4'>Contact Information</h1>
                     </div>
                     <div className='flex text-[15px] gap-3 font-normal '>
                     <Image className="" alt="vector" src={call}/>
